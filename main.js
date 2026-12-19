@@ -42,28 +42,6 @@ all('dialog').forEach(d=>{
 });
 
 }
-if($('#papers')){
-const years=Array.from(new Set(papers.map(p=>p.year))).sort().reverse();let selected='全部';
-function citation(p){
- const a=el('article'),title=el('h3'),authors=el('p'),url='https://doi.org/'+p.doi;
- const link=el('a',p.title);link.href=url;link.target='_blank';link.rel='noopener';title.append(link);
- p.authors.forEach((name,i)=>{if(i)authors.append(', ');authors.append(name==='Wei Zhang'?el('b',name):name)});
- const doi=link.cloneNode(false);doi.className='doi';doi.innerHTML='DOI '+arrow;doi.title=p.doi;doi.setAttribute('aria-label','打开 DOI '+p.doi);
- a.append(title,authors,el('em',p.journal),doi);return a
-}
-function show(){
- const data=papers.filter(p=>selected==='全部'||p.year===selected);
- $('#results').replaceChildren();$('#status').textContent='共 '+data.length+' 篇论文';
- all('#filters button').forEach(b=>b.setAttribute('aria-pressed',String(selected===b.textContent)));
- years.forEach(year=>{
-  const group=data.filter(p=>p.year===year);if(!group.length)return;
-  const d=el('details'),s=el('summary',year);s.append(el('small',group.length+' 篇'));d.append(s);d.open=true;
-  group.forEach(p=>d.append(citation(p)));$('#results').append(d)
- });
-}
-['全部',...years].forEach(y=>{const b=el('button',y);b.onclick=()=>{selected=y;show()};$('#filters').append(b)});
-show();
-}
 if($('#mesh')){
 const canvas=$('#mesh'),ctx=canvas.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)');
 let seed=137;function rnd(){seed=seed*16807%2147483647;return seed/2147483647}
