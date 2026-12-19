@@ -91,7 +91,11 @@ main{flex:1}
 .letter h2 span,.mail{color:var(--teal)}
 .message p{line-height:1.95;color:#384e60;margin-bottom:16px;text-align:justify}
 .mail{display:inline-flex;gap:9px;align-items:center;font-weight:600;border-bottom:1px solid #83cabb;padding:3px 0}
-.college{font-size:13px;color:#d9eded;margin-top:5px}
+aside{container-type:inline-size}
+.college{font-size:13px;color:#d9eded;margin-top:5px;line-height:1.7}
+.college span{color:white;white-space:nowrap}
+@container (max-width:285px){aside>div{gap:12px}aside img{width:clamp(60px,calc(100cqw - 172px),94px)}}
+@container (max-width:230px){aside>div{flex-direction:column;text-align:center}aside img{width:86px}}
 @media(max-width:950px){.letter{display:block}.message{margin-top:22px}.letter h2{font-size:clamp(21px,5.4vw,33px)}}
 @media(max-width:650px){.banner{padding:calc(var(--nav) + 34px) 0 32px}.banner:before{inset:0 0 0 16%;opacity:.48}.banner .eyebrow{font-size:11px}.banner h1{font-size:32px}.yearbar{padding:24px 0 15px}.message p{font-size:15px}.letter h2{margin-top:14px}.admission{padding-top:28px}aside>div{gap:12px}}
 
