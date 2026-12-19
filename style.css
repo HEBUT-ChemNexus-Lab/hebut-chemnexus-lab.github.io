@@ -124,12 +124,12 @@ nav a.active:after{bottom:0;left:4px;right:4px;width:auto;height:3px}
  :root{--nav:102px}
  .head{flex-direction:column;justify-content:flex-start}
  .brand{height:56px}
- nav{width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid #b9f2ff22}
+ nav{width:100%;display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid #b9f2ff22}
  nav a{height:45px;font-size:15px;letter-spacing:.035em}
  nav a.active:after{left:calc(50% - 31px);right:auto;width:62px}
  .hero{padding-top:clamp(267px,calc(61vw + 38px),310px)}
  
- .buttons{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+ .buttons{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
  .buttons .action{padding:12px 0;gap:6px;min-height:46px;font-size:14px;white-space:nowrap}
  .buttons svg{width:17px;height:17px}
  footer .row{flex-direction:column;gap:18px}
