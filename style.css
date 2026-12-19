@@ -93,7 +93,7 @@ main{flex:1}
 .mail{display:inline-flex;gap:9px;align-items:center;font-weight:600;border-bottom:1px solid #83cabb;padding:3px 0}
 aside{container-type:inline-size}
 .college{font-size:13px;color:#d9eded;margin-top:5px;line-height:1.7}
-.college span{color:white;white-space:nowrap}
+aside small{font-size:13px;white-space:nowrap}
 @container (max-width:285px){aside>div{gap:12px}aside img{width:clamp(60px,calc(100cqw - 172px),94px)}}
 @container (max-width:230px){aside>div{flex-direction:column;text-align:center}aside img{width:86px}}
 @media(max-width:950px){.letter{display:block}.message{margin-top:22px}.letter h2{font-size:clamp(21px,5.4vw,33px)}}
